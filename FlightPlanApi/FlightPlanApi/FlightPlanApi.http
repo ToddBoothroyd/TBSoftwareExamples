@@ -1,0 +1,6 @@
+@FlightPlanApi_HostAddress = http://localhost:3000
+
+GET {{FlightPlanApi_HostAddress}}/swagger
+Accept: application/json
+
+###

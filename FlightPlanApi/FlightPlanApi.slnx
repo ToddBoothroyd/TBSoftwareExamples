@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FlightPlanApi.Tests/FlightPlanApi.Tests.csproj" />
+  <Project Path="FlightPlanApi/FlightPlanApi.csproj" />
+</Solution>
