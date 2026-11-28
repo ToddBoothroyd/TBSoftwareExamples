@@ -1,0 +1,9 @@
+.subnavigation {
+    display: flex;
+    width: 75%;
+}
+
+.subnavigation div {
+    padding: 20px;
+    width: 100%;
+}

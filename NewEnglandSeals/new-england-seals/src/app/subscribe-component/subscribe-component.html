@@ -1,0 +1,31 @@
+<app-site-header></app-site-header>
+<h1>Newsletter Subscription</h1>
+<div class="content">
+<p>You want to keep abreast of all news New England Seals? Sign up for our quarterly newsletter!</p>
+<form [formGroup]="subscribeForm" (ngSubmit)="onSubmit()">
+    <section>
+      <nav>Name/Email</nav>
+      <div>
+        <input id="name" formControlName="name" placeholder="Enter your name" />
+        @if (name.errors?.['required'] && name.touched) {
+          <em>Please enter your name</em>
+        } @else if (name.errors?.['minlength'] && name.touched) {
+          <em>Please enter a valid name (at least 2 characters)</em>
+        } @else if (name.errors?.['restrictedCharacters'] && name.touched) {
+          <em>Please enter a valid name (no restricted characters)</em>
+        }
+        <input id="email" type="email" formControlName="email" placeholder="Enter your email" />
+        @if (email.touched && email.hasError('required')) {
+          <em>Please enter your email</em>
+        } @else if (email.touched && email.hasError('email')) {
+          <em>Please enter a valid email address</em>
+        }
+      </div>
+    </section>
+    
+    <div class="buttons">
+      <button type="button" class="secondary" (click)="cancelClick()">Cancel</button>
+      <button type="submit" class="primary" [disabled]="subscribeForm.invalid">Submit</button>
+    </div>
+</form>
+</div>

@@ -1,0 +1,16 @@
+<div class="header-structure">
+    <div><a routerLink="/welcome"><img src="./images/seal_logo.png" class="header-logo" /></a></div>
+    <div class="header-link-group">
+        <a class="header-link erste" [routerLink]="['/', PHOCIDAE_ROUTE]" routerLinkActive="header-link-active" ariaCurrentWhenActive="page">Family Phocidae</a>
+        <a class="header-link zweite" [routerLink]="['/', MARINE_MAMMALS_ROUTE]" routerLinkActive="header-link-active" ariaCurrentWhenActive="page">Marine Mammal Protections</a>
+        <a class="header-link dritte" [routerLink]="['/', SEALS_ROUTE]" routerLinkActive="header-link-active" ariaCurrentWhenActive="page">The Seals</a>
+        <a class="header-link viertel" [routerLink]="['/', IDENTIFICATION_ROUTE]" routerLinkActive="header-link-active" ariaCurrentWhenActive="page">Identification</a>
+        <a class="header-link funfte" [routerLink]="['/', CONSERVATION_ROUTE]" routerLinkActive="header-link-active" ariaCurrentWhenActive="page">Conservation</a>
+    </div>
+    
+    <div class="header-secondary-group">
+        <app-conditions></app-conditions>
+        <div><a [routerLink]="['/', SUBSCRIBE_ROUTE]" class="subscription-link">Subscribe to Newsletter</a></div>
+    </div>
+    
+</div>

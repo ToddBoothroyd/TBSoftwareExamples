@@ -1,0 +1,20 @@
+html {
+    background-color: green;
+} 
+
+body {background-color: orange ;}
+
+div {
+    width: 100%;
+    border-color: bisque;
+    border-width: 10px;
+    background-color: black;
+    align-items: center;
+    align-content: center;
+}
+div img {
+    align-self: center;
+    width: 300px;
+    background-color: aquamarine;
+    margin-top: 20px;
+}

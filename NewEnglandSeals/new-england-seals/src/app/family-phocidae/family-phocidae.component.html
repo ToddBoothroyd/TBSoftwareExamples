@@ -1,0 +1,105 @@
+<app-site-header/>
+<h1>{{title()}}</h1>
+<p></p>
+<div ngTabs>
+  <div ngTabList selectionMode="explicit" selectedTab="overview">
+    <div ngTab value="overview">Overview</div>
+    <div ngTab value="seal101">Seal 101</div>
+    <div ngTab value="evolution">Evolutionary History</div>
+    <div ngTab value="hearing">Hearing</div>
+    <div ngTab value="vision">Vision</div>
+  </div>
+
+  <div class="sliding-window">
+    <div ngTabPanel [preserveContent]="true" value="overview">
+      <ng-template ngTabContent>
+        <div class="spacer">Gray, harbor, harp, hooded and ringed seals all belong to the family Phocidae, the scientific name for “earless seals.”  They are also called the “true seals” and sometimes “crawling seals.”  The author will also often use “phocids,” particularly when referring to this group.</div>
+        <div class="spacer">Nineteen living species are recognized in the current Society for Marine Mammalogy list.  That number can change when new genetic and anatomical evidence alters taxonomy.  Phocids occupy every major ocean, especially polar and temperate waters, and a few populations live entirely in freshwater lakes.  They breed or rest on sea ice, beaches, sandbars, rocky ledges, and other shorelines.  This chapter covers the family traits; the species chapters show how much variation fits inside that shared body plan.</div>
+        <div class="spacer">We do have a lot to cover.  We will begin with the features that distinguish phocids from other pinnipeds, then move through classification, evolutionary history, anatomy, movement, senses, feeding, reproduction, molting, and diving physiology.  Ecological roles come last, where the pieces can be considered together.</div>
+        <div class="spacer">The anatomy sections give special attention to hearing, vision, and vibrissae, the sensitive whiskers that detect touch and water movement.  We will also answer practical questions: how does a seal stay warm, find prey in dim water, and remain submerged far longer than a human swimmer?</div>
+        <div class="spacer">This chapter goes deeper than the species profiles, but the goal remains practical: explain anatomy only as far as it helps you recognize a seal and understand what it is doing.  Scientific terms appear where useful, followed by plain-language meaning.</div>
+      </ng-template>
+    </div>
+
+    <div ngTabPanel [preserveContent]="true" value="seal101">
+      <ng-template ngTabContent>
+        <div class="spacer">At a high level, the three living pinniped families differ most visibly in ears and movement on land.  Sea lions and fur seals, the otariids, have external ear flaps and can rotate their hind flippers beneath the body.  Walruses can also bring the hind flippers forward.  Phocids lack external ear flaps and cannot rotate the hind flippers beneath the pelvis, so they move on land by flexing the trunk and pulling with the fore flippers.</div>
+        <div class="spacer">In the water, otariids generate most thrust with their long fore flippers.  Phocids generate most thrust by sweeping the hindquarters and rear flippers from side to side, while the fore flippers steer.  Walruses use both sets of flippers, so calling them simply identical to phocids would be an oversimplification.</div>
+        <div class="spacer">All seals hear, but phocids are called “earless” because they have no external ear flaps.  A small ear opening lies behind each eye and may look like a dimple.  The canal can close during a dive.  Their underwater hearing is highly developed, a subject covered in another tab.</div>
+        <div class="spacer">All pinnipeds have hair, although the amount and insulating value differ.  Adult phocid hair is short and lies close to the body; it is measured in millimeters, not centimeters.  Blubber provides most insulation in adult true seals.  Some pups are born in a longer, woollier natal coat called lanugo, which is later shed.</div>
+      </ng-template>
+    </div>
+
+    <div ngTabPanel [preserveContent]="true" value="evolution">
+      <ng-template ngTabContent>
+        <div class="spacer">The pinniped story begins roughly 30 million years ago, when early relatives of modern seals were becoming increasingly adapted to water.  Pinnipeds belong to Arctoidea, the dog-like carnivore branch that also contains bears, weasels, otters, skunks, and raccoons.  Living members of those groups are relatives, not direct ancestors of seals.</div>
+        <div class="spacer">The oldest definitive pinniped fossils come from the North Pacific and date to about 30.6 to 23 million years ago.  Later fossils show the lineage spreading and diversifying as coastlines, currents, prey, and climate changed.</div>
+        <div class="spacer">Modern evidence supports pinniped monophyly, meaning sea lions, fur seals, walruses, and true seals share one evolutionary origin.  Enaliarctos is an important early pinniped relative, but it should not be presented as the single known ancestor of every living species.  Puijila, an older semiaquatic carnivore with webbed feet rather than full flippers, helps illustrate an earlier stage in the transition toward aquatic life.</div>
+        <div class="spacer">Several early pinniped species are grouped informally as enaliarctines.  They do not represent five species independently inventing flippers at the same time.  Instead, they are branches near the base of the pinniped family tree.  Other early groups, including the extinct desmatophocids, later disappeared.</div>
+        <div class="spacer">Scientists still debate the exact branching order among early pinnipeds and their closest arctoid relatives.  New fossils and genetic studies continue to refine the timing.  The firmer conclusion is that the three living pinniped families form one natural evolutionary group.</div>
+        <div class="spacer">It is therefore misleading to ask whether seals evolved from a modern bear, otter, or weasel.  Pinnipeds and those living animals descended from older shared ancestors.  Their family branches separated millions of years ago.</div>
+        <div class="spacer">Older accounts sometimes presented a “bear origin” and an “otter or weasel origin” as competing stories.  Modern analyses place pinnipeds among the arctoid carnivores, near the branches containing musteloids and bears, while the exact relationship among the deepest branches remains an area of research.</div>
+        <div class="spacer">The once-popular idea that true seals and eared seals arose separately is not supported by the strongest modern molecular evidence.  Phocids, otariids, and walruses are understood as parts of one evolutionary radiation.</div>
+        <div class="spacer">True seals, sea lions, and walruses share a common semiaquatic ancestor within the dog-like branch of Carnivora.  Bears, otters, and weasels are living relatives on neighboring branches, not direct ancestors of modern pinnipeds.</div>
+        <div class="spacer">Through the Miocene and later periods, pinnipeds spread through the oceans and developed a wide range of body sizes, diets, and breeding strategies.  Living phocids now occur in both hemispheres and include marine, coastal, ice-associated, and freshwater forms.</div>
+        <div class="spacer">The earliest accepted phocids appear in the North Atlantic or the connected Paratethys region during the early to middle Miocene, roughly 19 to 14 million years ago.  Fossils assigned to early seals are incomplete, and their exact placement can change as specimens are reexamined.</div>
+        <div class="spacer">Harbor, gray, harp, hooded, and ringed seals belong to the northern phocid branch, Phocinae.  Fossils such as Leptophoca from Europe and the eastern United States help trace that branch, but paleontologists do not treat one named fossil as a simple direct ancestor of every modern northern seal.</div>
+        <div class="spacer">Do not let the names make your head hurt.  The practical point is that a seal in New England represents an old and adaptable lineage.  Over millions of years, phocids expanded into temperate seas, polar ice, and even a few freshwater lakes.</div>
+      </ng-template>
+    </div>
+    
+    <div ngTabPanel [preserveContent]="true" value="hearing">
+      <ng-template ngTabContent>
+        <div class="spacer">Earless seals hear both above and below the surface.  They simply lack the external ear flap, also called the auricle or pinna.  A small opening behind each eye leads into the ear canal and can close during a dive.</div>
+        <div class="spacer">Phocids use the same basic mammalian hearing pathway as humans: ear canal, eardrum, middle-ear bones, cochlea, auditory nerve, and brain.  The proportions and surrounding tissues differ.  Those adaptations reduce troublesome air spaces under pressure and help transmit sound in water.</div>
+        <div class="spacer">In a human, the outer ear channels sound down the ear canal to the eardrum, also called the tympanic membrane.  The vibrating eardrum begins the mechanical part of hearing.</div>
+        <div class="spacer">Three middle-ear bones—the malleus, incus, and stapes—carry and amplify that vibration toward the inner ear.</div>
+        <div class="spacer">The inner ear contains the cochlea, a fluid-filled spiral lined with sensory hair cells.  Fluid motion bends those cells, converting mechanical vibration into electrical signals that travel along the auditory nerve to the brain.</div>
+        <div class="spacer">Phocids use the same basic mammalian pathway—eardrum, middle-ear bones, cochlea, and auditory nerve—but the outer and middle ear are modified for life in water.  They have no external ear flap, and the small opening can close during a dive.</div>
+        <div class="spacer">In air, sound can travel through the ear canal to the eardrum even without an external ear flap.  Phocid hearing in air is useful, but sensitivity and direction-finding differ by species and pitch.  Underwater, sound also reaches the ear through tissues of the head.</div>
+        <div class="spacer">Pressure-related changes in the ear's soft tissues and blood-filled spaces help protect delicate structures and reduce troublesome air spaces during dives.  The exact mechanics differ among pinniped species and are more complicated than saying the ear simply collapses or fills with water/blood.</div>
+        <div class="spacer">Underwater sound can reach a phocid through the tissues and bones of the head as well as through the ear opening and eardrum.  During a dive, cavernous tissue around the ear fills with blood, reducing compressible air spaces and helping the ear work as pressure rises.  Vibrations move the enlarged middle-ear bones; the stapes then drives the oval window of the inner ear.  Fluid waves move through the cochlea, where hair cells turn motion into nerve signals for the brain.  Scientists are still working out how much sound follows each route, and the balance differs among species.</div>
+        <div class="spacer">A seal does not pinch its nose and consciously equalize like a scuba diver.  Flexible tissues and blood-filled spaces around the middle ear reduce compressible air volume as pressure rises.  The mechanism manages routine pressure changes automatically, although it does not make every seal immune to trauma or disease.</div>
+        <div class="spacer">The three middle-ear bones—the malleus, incus, and stapes—are relatively robust and differ in mass and shape from ours.  Those differences help transmit vibration in water; they do not support a simple claim that every phocid hears every sound better than a human.</div>
+        <div class="spacer">Phocids hear across a broad frequency range, but a detection limit is not the same thing as equally sharp hearing at every pitch.  NOAA currently uses an estimated functional underwater range of about 50 hertz to 86 kilohertz for the group and an in-air range of about 75 hertz to 30 kilohertz.  Individual species and test methods vary.  Harbor seals, for example, often show their best underwater sensitivity across roughly 500 hertz to 40 kilohertz, even though they can detect some sounds beyond that band.</div>   
+        <div class="spacer">Simplified underwater hearing pathway in a phocid.  Sound vibrates head and ear tissues, moves the middle-ear bones and oval window, then creates fluid waves in the cochlea that become signals in the auditory nerve.  The external canal and eardrum remain relevant, especially in air.</div>
+        <div class="spacer">Measured hearing ranges differ among species, ages, individuals, and test methods.  The field-guide takeaway is simpler: the absence of visible ears does not imply weak hearing.  Phocids can detect and locate underwater sounds, but no raw frequency limit or nerve-cell count establishes which animal “hears best.”</div>
+        <div class="spacer">Hearing supports orientation, social calls, predator awareness, and prey detection.  Phocids combine it with vision and vibrissae rather than relying on one sense alone.</div>
+      </ng-template>
+    </div>
+
+    <div ngTabPanel [preserveContent]="true" value="vision">
+      <ng-template ngTabContent>
+        <div class="spacer">Seal eyes function in both air and water.  A large, nearly spherical lens supplies most focusing power underwater, while a flattened central area of the cornea and muscular iris help maintain useful vision in air.  Performance still varies with species, light level, viewing distance, and whether the animal is above or below water.</div>
+        <div class="spacer">A seal's eye must manage dim depths as well as bright glare from water, snow, or ice.  A muscular iris can open wide in low light and narrow the pupil to a slit in bright conditions.</div>
+        <div class="spacer">Lacrimal glands produce tears that protect and lubricate the eye.  Tears do not drain through an obvious external duct as efficiently as ours, which helps explain the damp or “tear-rimmed” appearance common in healthy seals.</div>
+        
+        <h3>Eyesight - Underwater Emmetropia</h3>
+        <div class="spacer">A seal and a human eye share the same major parts: cornea, iris, pupil, lens, and retina.  The proportions differ.  A seal's lens is large and nearly spherical, giving it strong focusing power underwater; the human eye depends much more on the curved cornea in air.</div>
+        <div class="spacer">In clear water, seals can see well below the surface and perform especially well in dim light.  They can also see usefully in air.  Some may be mildly nearsighted under particular conditions, but describing all seals as unable to focus beyond nearby objects on land is too strong.</div>
+        <div class="spacer">The answer depends on refraction: the bending of light when it crosses between materials with different optical properties.  The cornea and lens must bend incoming rays so they meet on the retina.</div>
+        <div class="spacer">A human eye and a seal eye contain the same basic optical parts, but they divide the focusing work differently.  Humans depend strongly on the air-to-cornea boundary.  Seals depend much more on the lens.</div>
+        <div class="spacer">When light crosses from one transparent material to another at an angle, its speed and direction change.  The amount of bending depends on each material's refractive index, not simply on everyday ideas of density.</div>
+        <div class="spacer">When light crosses from air into water at an angle, it slows and bends toward the perpendicular.  That bending is refraction.  The exact angle depends on the angle of entry   and the refractive index of  the two media.</div>
+        The eye must bend incoming light so it converges on the retina, the light-sensitive layer at the back of the eye.  The cornea and lens share that work, but the balance changes when the eye is surrounded by water.
+        A convex lens brings light rays together.  In the eye, curved optical surfaces work as a system rather than as one simple glass lens.  A stronger curve generally adds focusing power.
+        <div class="spacer">Aqueous humor fills the space in front of the lens, while vitreous humor fills most of the globe behind it.  Light passes through both before reaching the retina.</div>
+        <div class="spacer">In air, the curved human cornea provides most of the eye's focusing power.  The lens then fine-tunes the focus so the image falls on the retina.</div>
+        <div class="spacer">Underwater, the refractive difference between water and the human cornea is small, so the cornea loses much of the focusing power it has in air.  The lens cannot fully make up the difference, and the image falls out of focus.  A mask restores an air space in front of the cornea.</div>
+        <div class="spacer">A seal's cornea has a flatter central region than a human cornea, so it adds less focusing power.  Underwater, the large, nearly spherical lens bends the incoming light strongly enough to place an image on the retina.  That lens-centered system is the key to clear underwater vision.</div>
+        <div class="spacer">A mask restores an air space in front of the human cornea, allowing it to recover most of its normal focusing power.  The flat mask window also makes underwater objects appear larger and closer than they are.</div>
+        <div class="spacer">In air, the cornea bends light more strongly than it does underwater.  The flattened central cornea, a slit-like pupil in bright light, and the eye's focusing muscles help compensate.  The result is useful amphibious vision rather than a simple switch from sharp underwater sight to severe nearsightedness on land.</div>
+        <div class="spacer">The short version is this: humans rely heavily on the cornea in air and need a mask to restore that air boundary underwater.  Seals rely much more on a powerful lens and have additional structures that let the eye work across both environments.</div>
+        <div class="spacer">Seals also have a highly developed iris that can open widely in dim water and narrow to a slit in bright light.  Muscles change the lens position and shape enough to adjust focus; the lens is living tissue, not glass.</div>
+
+        <h3>Vision - Rods and Reflection</h3>
+        <div class="spacer">Visible light contains a range of wavelengths that we perceive as colors.  Red light has a longer wavelength than violet light. Water absorbs and scatters different wavelengths at different rates.  Red light is usually lost first, while blue-green light penetrates farther in clear ocean water.  Suspended particles and dissolved material can change that pattern, and total light decreases rapidly with depth. Seals are adapted to dim underwater light.  Their retinas contain many rod photoreceptors, which are sensitive in low   light, and many species have a reflective layer called the tapetum lucidum.  It sends some light through the retina a second time and can create the familiar eye shine.</div>
+
+        <h3>Vision - Color Blindness & Visual Field</h3>
+        Many pinnipeds appear to have limited color vision because they possess only one functional cone class.  That is closer to monochromatic vision than to the three-cone color vision of most humans.  It does not mean their world lacks contrast; rods, brightness, motion, and underwater light conditions still provide abundant visual information.
+        <div class="spacer">Eye placement gives seals a broad view that is useful for scanning above, below, and to the sides.  Exact field measurements depend on posture and method, so identification should not rely on a single quoted angle or "blind spot."</div>
+      
+</ng-template>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,23 @@
+import { Component, signal } from '@angular/core';
+import { SiteHeaderComponent } from '../site-header/site-header.component';
+import { DataService } from '../services/data.service';
+import { IPinniped } from '../models/pinniped.model';
+import { TabsComponent } from '../tabs-component/tabs-component';
+
+@Component({
+  imports: [SiteHeaderComponent, TabsComponent],
+  selector: 'app-harp.component',
+  styleUrl: './harp.component.css',
+  templateUrl: './harp.component.html',
+})
+export class HarpComponent {
+  private readonly title = signal(': Harp Seals');
+  seals: IPinniped[] = [];
+  
+  constructor(private dataService: DataService) {
+  }
+
+  ngOnInit() {
+    this.seals = this.dataService.getPinnipeds();
+  }
+}

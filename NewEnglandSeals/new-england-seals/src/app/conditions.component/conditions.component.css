@@ -1,0 +1,10 @@
+:host {
+    display: block;
+    width: 300px;
+
+    div {
+        display: flex;
+        justify-items: first baseline;
+        align-items: center;
+    }
+}

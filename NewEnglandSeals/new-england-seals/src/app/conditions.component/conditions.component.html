@@ -1,0 +1,7 @@
+    @if (weatherResponse(); as response) {
+      <div>>&nbsp;{{ response.metadata.name }}</div>
+      <div>>>&nbsp;Water Temp: {{response.data[0].v}}°F</div>
+    } @else {
+      <p>Loading water temperature data...</p>
+    }
+

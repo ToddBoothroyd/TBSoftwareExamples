@@ -1,0 +1,69 @@
+<app-site-header/>
+<h1>{{title()}}</h1>
+<p></p>
+<div ngTabs>
+  <div ngTabList selectionMode="explicit" selectedTab="overview">
+    <div ngTab value="overview">Overview</div>
+    <div ngTab value="population">Population Status</div>
+    <div ngTab value="concise">Concise Conservation Status</div>
+  </div>
+
+  <div class="sliding-window">
+    <div ngTabPanel [preserveContent]="true" value="overview">
+      <ng-template ngTabContent>
+        <p>Let's start with good news.  Gray and harbor seals have returned to New England after bounty programs and unregulated killing drove them to very low numbers in the nineteenth and early twentieth centuries.  Recovery followed state protection, the 1972 MMPA, immigration from Canadian colonies, and decades without a legal commercial kill in U.S.  waters.  We do not have precise precolonial counts, so "recovered" should not be confused with "back to an exact historical number."</p>
+        <p>To recap, Maine and Massachusetts once paid bounties for seals, and seals were also killed elsewhere because fishermen viewed them as competitors.  Indigenous peoples and later colonists had hunted seals for food and materials for centuries, but the government bounty programs and other widespread killing occurred on a different scale.  By the mid-twentieth century, breeding colonies had disappeared from much of New England and seal sightings had become uncommon.</p>
+        <p>Massachusetts protected gray seals in 1964, and the federal Marine Mammal Protection Act followed in 1972.  Today gray and harbor seals in New England are protected under the MMPA.  Harp, hooded, ringed seals, and walruses are protected as well when they   enter U.S.  jurisdiction, but their global conservation status differs by species.</p>
+        <p>The comeback is a conservation success and a reminder that food webs are complicated.  Seals consume many prey species, move nutrients, and are prey for sharks.  The return of white sharks to Cape Cod is strongly associated with abundant gray seals, but neither the earlier absence of sharks nor changes in crab abundance can be assigned to seals alone.</p>
+        <p>Humans also depend on functioning ecosystems.  No single species guarantees ecological balance, and nature does not remain fixed.  Conserving seals nevertheless protects biological diversity and preserves relationships among predators, prey, nutrients, and habitats that we are still learning to understand.</p>
+        <p>Other North Atlantic seals present a mixed picture.  The IUCN classifies the harp seal as Near Threatened and the hooded seal as Endangered, with declining sea-ice habitat central to both assessments.  Ringed seals remain Least Concern at the species level, but that global category masks serious risks to several subspecies and regional populations.</p>
+      </ng-template>
+    </div>
+
+    <div ngTabPanel [preserveContent]="true" value="population">
+      <ng-template ngTabContent>
+        <h2>Gray and Harbor</h2>
+Gray and harbor seals are not listed under the U.S.  Endangered Species Act, and both remain protected by the MMPA.  NOAA estimates roughly 450,000 gray seals in U.S.  and Canadian waters combined; the eastern U.S.–Canada harbor-seal population appears stable.  These are estimates with uncertainty, not head counts. 
+<p>Neither gray nor harbor seals are listed under the U.S. Endangered Species Act, and both are classified globally as Least Concern.  That does not mean every local group is increasing or that future conditions are secure.  Harbor seals are widespread and adaptable, but individual stocks have experienced disease outbreaks and regional declines.</p>
+<p>The return of breeding and haul-out groups gives scientists opportunities that were scarce when seals were uncommon in New England.  Researchers are studying carrying capacity, which is the number of animals an area can support under particular conditions.  That number is not fixed.  It changes with prey, habitat, disease, human activity, immigration, and climate, so scientists cannot point to one permanent maximum for the region.</p>
+<p>The return of gray seals has also coincided with increased seasonal use of Cape Cod waters by white sharks.  Gray seals are important prey and help explain why sharks concentrate near some colonies.  However, prey availability is not the only influence on shark distribution.  Water temperature, migration, life stage, survey effort, and other prey also matter, so the parallel return of seals and sharks should be described as a strong ecological association rather than a one-cause explanation.</p>
+
+<h2>Harp, Hooded, and Ringed Seals</h2>
+Harp, hooded, and ringed seals are unusual visitors to New England, so their status must be judged across the North Atlantic and Arctic.  In the 2025 IUCN Red List update, harp seal moved from Least Concern to Near Threatened and hooded seal from Vulnerable to Endangered, with sea-ice loss central to both changes. 
+<p>NOAA estimates about 7 million harp seals in the western North Atlantic stock and about 594,000 hooded seals in the same region.  Ringed seals number in the millions globally, but several named populations face much greater risk than the global total suggests.</p>
+<p>People have hunted seals for subsistence, trade, and commercial products for centuries.  The conservation question is not simply "hunting or no hunting"; it is whether removals are legal, humane, reported, scientifically monitored, and sustainable for the particular stock.</p>
+<p>Canada introduced quota management in 1971 and later added licensing, reporting, monitoring, and humane-harvest requirements.  Since 1987, Canada has prohibited harvesting harp-seal whitecoats and hooded-seal bluebacks.  The restriction applies to those early pelage stages; it is not a ban on every young or adult seal harvest.</p>
+<p>North Atlantic countries do not use one common system.  Iceland, Greenland, Canada, and other jurisdictions apply their own laws, permits, reporting requirements, seasons, and species-specific restrictions.  Subsistence, commercial, and personal harvests may also be treated differently.</p>
+<p>Those rules reflect local population conditions and can change.  A restriction that is appropriate for a small regional population does not necessarily describe the status of the species elsewhere.  Anyone writing about a current harvest should therefore check the responsible government's latest regulation rather than rely on a general summary.</p>
+<p>For many ice-dependent seal populations, climate-driven loss of stable sea ice and snow is the leading long-term concern.  The exact pressures differ by species and region.  Hooded seals depend on drifting pack ice for pupping and nursing, while ringed seals depend on snow-covered birth lairs.  Entanglement, harvest, disturbance, contaminants, and changing prey can add to those pressures.</p>
+<p>Poor ice conditions do not simply stop mating.  They can remove or weaken the platforms and snow lairs used for birth, nursing, rest, and protection.  Early breakup may separate mothers and pups, increase exposure to cold and predators, or force pups into the water before they are fully prepared.  The result varies by species, location, and year, but repeated poor-ice seasons can reduce recruitment, meaning the number of young animals that survive to join the population.</p>
+
+      </ng-template>
+    </div>
+
+    <div ngTabPanel [preserveContent]="true" value="concise">
+      <ng-template ngTabContent>
+Conservation status can be confusing because it is measured in different ways.  The IUCN Red List describes the risk of extinction across a species’ global range.  National laws, such as the U.S. Endangered Species Act, may protect particular populations or subspecies.  A seal can therefore be relatively secure worldwide while facing serious problems in one region.  It is also important to remember that “Least Concern” does not mean “no concern.”
+
+<p>The following breakdown will list species, global conservation status, and conservation picture.</p>
+
+<h3>Gray Seal – Least Concern</h3>
+Gray seals have recovered substantially in parts of the North Atlantic following centuries of hunting.  Their numbers are comparatively strong, although entanglement in fishing gear, deliberate killing, vessel strikes, pollution, disease, and disturbance at breeding and resting sites remain concerns.
+
+<h3>Harbor Seal – Least Concern</h3>
+Harbor seals remain widespread, but local populations do not always follow the same trend.  Disease outbreaks can kill large numbers in a short period.  Additional concerns include entanglement, habitat disturbance, illegal feeding, harassment, contaminants, vessel traffic, underwater noise, and loss of undisturbed haul-out sites.
+
+
+<h3>Harp Seal – Near Threatened</h3>
+Harp seals are still numerous, particularly in the western North Atlantic, but their dependence on seasonal sea ice makes them increasingly vulnerable.  Poor ice years can cause heavy pup mortality before the pups are ready to swim.  Hunting, entanglement, changes in prey, pollution, and industrial activity add to the pressure.
+
+<h3>Hooded Seal – Endangered</h3>
+Hooded seals were reclassified as Endangered by the IUCN in 2025.  They give birth and nurse their pups on drifting pack ice, making reliable ice conditions especially important.  Climate-driven ice loss, historical hunting, accidental capture in fishing gear, and uncertainty about population trends are major concerns.
+
+<h3>Ringed Seal – Least Concern Globally; Threatened Regionally</h3>
+The global category can hide serious regional problems.  Under the U.S. Endangered Species Act, the Arctic, Baltic, and Okhotsk subspecies are listed as Threatened, while the Ladoga and Saimaa subspecies are Endangered.  Ringed seals require both sea ice and sufficient snow in which to build birth lairs.  Earlier ice breakup, reduced snowfall, entanglement, shipping, and oil and gas development threaten different populations.
+
+      </ng-template>
+    </div>
+  </div>
+</div>
